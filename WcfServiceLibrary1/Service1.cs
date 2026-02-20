@@ -40,7 +40,7 @@ namespace WcfServiceLibrary1
 
         public string MyMethod(int value)
         {
-            return string.Format("You entered: {0}", value);
+            return new string((char)(value + 65), value);
         }
 
         public string GetData(int value)
