@@ -55,7 +55,8 @@ namespace Client
                         // Use the client
                         try
                         {
-                            string result = client.GetData(42);
+                            //string result = client.GetData(42);
+                            string result = client.MyMethod(42);
                             Console.WriteLine($"Result: {result}");
 
                             // Close the channel when done
